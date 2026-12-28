@@ -74,13 +74,13 @@ h1 {
   background-color: #0b4f6c;
 }
 
-@media (min-width: 768px) {
+@media screen and (min-width: 768px) {
   .tour-card {
     flex-basis: 48%;
   }
 }
 
-@media (min-width: 1024px) {
+@media screen and (min-width: 1024px) {
   .tour-card {
     flex-basis: 23%;
   }
